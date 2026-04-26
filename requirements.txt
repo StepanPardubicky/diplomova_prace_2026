@@ -1,0 +1,12 @@
+ipykernel==6.29.5
+ipython==9.2.0
+numpy==2.2.5
+pandas==2.2.3
+odfpy==1.4.1
+matplotlib==3.10.1
+seaborn==0.13.2
+statsmodels==0.14.4
+scipy==1.15.3
+black==25.9.0
+flake8==7.3.0
+pytest==9.0.1
